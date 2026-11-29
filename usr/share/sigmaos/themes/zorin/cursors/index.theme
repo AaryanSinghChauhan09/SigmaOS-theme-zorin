@@ -1,0 +1,14 @@
+# SigmaOS Zorin Cursor Theme
+# References Bibata-Modern-Classic
+
+[Cursor Theme]
+Name=SigmaOS Zorin
+Comment=Neutral cursor theme for SigmaOS
+Inherits=Bibata-Modern-Classic,breeze,cursors
+
+[Cursor Theme:SigmaOS Zorin]
+Directories=24x24
+
+[24x24]
+Size=24
+Type=Fixed

@@ -1,19 +1,37 @@
-# SigmaOS Theme (zorin)
+# SigmaOS-theme-zorin
 
-> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+zorin-inspired SigmaOS desktop theme.
 
 ## Overview
 
-SigmaOS visual theme for zorin-based systems. Provides GTK themes, icon themes, fonts, and desktop environment styling.
+Provides a complete desktop theming solution for SigmaOS with zorin-inspired aesthetics. Includes configurations for Hyprland, Waybar, GTK, terminals, icons, cursors, and wallpapers.
 
-## Component Metadata
+## Components
 
-- `kind`: theme
-- `format`: source
-- `tier`: 1
-- `stability`: active
+- **Hyprland**: Window manager configuration
+- **Waybar**: Status bar styling
+- **GTK 3.0/4.0**: Application theming for GTK-based apps
+- **Icons**: Papirus-Dark based icon theme
+- **Cursors**: Bibata-Modern-Classic cursor theme
+- **Wallpapers**: Gradient background configuration
+- **Terminals**: Foot and Alacritty color schemes
+
+## Installation
+
+```bash
+./tools-sigmaos.sh install
+```
+
+## Usage
+
+Apply the theme using `sigmaos-theme`:
+
+```bash
+sigmaos-theme apply zorin
+```
 
 ## See Also
 
-- [SigmaOS-theme-generic](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-generic) — Generic theme fallback
-- [SigmaOS-sigma-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-kernel) — Core kernel
+- [SigmaOS-theme-generic](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-generic) — Generic theme
+- [SigmaOS-theme-arch](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-arch) — Arch-specific theme
+- [SigmaOS-sigmaos-theme](https://github.com/AaryanSinghChauhan09/SigmaOS-sigmaos-theme) — Theme manager
