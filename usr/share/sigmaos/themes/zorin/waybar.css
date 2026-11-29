@@ -1,0 +1,23 @@
+/* Zorin SigmaOS Waybar theme – Zorin Grey palette */
+window#waybar {
+    background: rgba(42, 42, 42, 0.8);
+    color: #d0d0d0;
+}
+module.text.text {
+    color: #d0d0d0;
+}
+module.text.background {
+    background: rgba(42, 42, 42, 0.8);
+}
+#clock {
+    color: #0078d7;
+}
+#battery {
+    color: #5bc4af;
+}
+#network {
+    color: #5bc4af;
+}
+#audio {
+    color: #2A2A2A;
+}

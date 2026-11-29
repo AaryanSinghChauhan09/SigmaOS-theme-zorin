@@ -1,0 +1,13 @@
+[component]
+name = "sigmaos-theme-zorin"
+kind = "theme"
+format = "source"
+version = "1.0.0"
+tier = 1
+stability = "active"
+language = "shell"
+description = "SigmaOS visual theme for zorin-based systems"
+
+[contract]
+provides = ["theme"]
+depends_on = []
