@@ -1,6 +1,6 @@
 ---
 name: sigmaos-theme-zorin-maintenance
-description: Maintain SigmaOS-theme-zorin (sigmaos): SigmaOS visual theme for zorin-based systems
+description: "Maintain SigmaOS-theme-zorin (sigmaos): SigmaOS visual theme for zorin-based systems"
 ---
 
 # SigmaOS-theme-zorin Maintenance & Parity Skill
