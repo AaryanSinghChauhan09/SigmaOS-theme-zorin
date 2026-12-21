@@ -11,11 +11,10 @@ Automated agents working on this component must:
 ## Build & Test
 
 ```sh
-cargo build
-cargo test
-cargo clippy
-cargo fmt
+bash -n tools-sigmaos.sh
 ```
+
+Data/config-only component — no compile step; CI validates manifests and shell syntax.
 
 ## Rules
 
