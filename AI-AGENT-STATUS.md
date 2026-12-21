@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-theme-zorin
 - **Description:** SigmaOS visual theme for zorin-based systems
-- **Implementation:** No source files detected (meta/docs only)
+- **Implementation:** 1 shell script(s), ~76 LOC
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs: correct build/test gates for non-Rust component (2026-12-21)
