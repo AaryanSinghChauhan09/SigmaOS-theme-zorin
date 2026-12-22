@@ -5,7 +5,7 @@ SigmaOS component: **SigmaOS-theme-zorin**.
 Automated agents working on this component must:
 - Maintain `#![forbid(unsafe_code)]` where applicable (except low-level kernel/MM/driver modules).
 - Keep all code and documentation SigmaOS-native (no foreign distro references).
-- Run `cargo test --offline --lib` before committing (for `#![no_std]` kernel crates).
+- Data/config-only component — no compile step; verify with `bash -n tools-sigmaos.sh` (see Build & Test).
 - Keep `COMPONENT.toml`, `README.md` (`## See Also`), and `tools-sigmaos.sh` up to date.
 
 ## Build & Test
