@@ -34,4 +34,4 @@ sigmaos-theme apply zorin
 
 - [SigmaOS-theme-generic](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-generic) — Generic theme
 - [SigmaOS-theme-arch](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-arch) — Arch-specific theme
-- [SigmaOS-sigmaos-theme](https://github.com/AaryanSinghChauhan09/SigmaOS-theme) — Theme manager
+- [SigmaOS-theme](https://github.com/AaryanSinghChauhan09/SigmaOS-theme) — Theme manager
