@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** 1 shell script(s), ~76 LOC
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: fix See Also links to match link targets and add descriptions (2026-12-22)
+- **Last commit:** docs: correct AGENTS.md build/test instructions for non-Rust component (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
